@@ -14,6 +14,7 @@
 ---
 
 ## Week 1 (May 9 - 15)
+![12650723674_d5c85af332_k](https://github.com/paulhibbitts/Markdown-File-Tests/assets/1812771/447a495d-ad0e-4e36-9e88-18a2c3be7028)
 
 ![UX - User Experience](images/12650723674_d5c85af332_k.jpg ':class=banner-image')
 
