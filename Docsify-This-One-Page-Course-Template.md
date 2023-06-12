@@ -35,7 +35,7 @@
 ##### Recommended Reading | Week 1  
 <a class="embedly-card" data-card-controls="0" data-card-align="left" href="https://www.nngroup.com/articles/usability-101-introduction-to-usability/">Usability 101: Introduction to Usability</a>
 
-![Flowchart](images/[4853380320_492f9dce63_b.jpg](https://github.com/paulhibbitts/Markdown-File-Tests/assets/1812771/0b6ff6f7-704a-4904-9536-c7609949150e) ':class=banner-image')
+![Flowchart](https://github.com/paulhibbitts/Markdown-File-Tests/assets/1812771/0b6ff6f7-704a-4904-9536-c7609949150e) ':class=banner-image')
 
 ---
 
